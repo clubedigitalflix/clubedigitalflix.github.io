@@ -1,8 +1,16 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.clubedigitalflix.teleprompter",
-    "sha256_cert_fingerprints": ["A1:88:DD:2A:F6:F9:26:19:88:31:E9:9C:C3:62:E2:D6:C3:CE:64:08:AB:B8:DB:F6:DA:18:F3:2C:79:61:0B:5E"]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.clubedigitalflix.teleprompter",
+      "sha256_cert_fingerprints": [
+        "13:FA:FB:56:97:60:5C:69:BF:27:E9:49:F3:56:22:CB:2A:C8:27:02:23:21:91:2E:59:63:F4:6C:DF:84:A2:D6",
+        "A1:88:DD:2A:F6:F9:26:19:88:31:E9:9C:C3:62:E2:D6:C3:CE:64:08:AB:B8:DB:F6:DA:18:F3:2C:79:61:0B:5E",
+        "C9:1C:16:5B:62:00:8B:B1:8A:2F:A0:81:33:06:E6:01:73:6A:73:42:A7:E6:40:60:15:D3:A8:D0:F2:2E:91:8F"
+      ]
+    }
   }
-}]
+]
